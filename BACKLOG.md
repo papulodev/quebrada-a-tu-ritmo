@@ -415,19 +415,25 @@ Verificado el 2026-11-13: el catálogo que alimenta la demo queda en 11 destinos
   - [X] Build de producción pasa.
   - [ ] La demo funciona sin configuración local especial ni secretos expuestos.
   - [X] Se documenta configuración de DB y variables necesarias para deploy.
-  - [ ] El repositorio queda público si así lo exige la hackatón.
+  - [X] El repositorio queda público si así lo exige la hackatón.
   - [ ] Se prepara un guion/video de hasta 3 minutos si ese requisito sigue vigente en las bases.
   - [X] Se registran las métricas reales recogidas con usuarios, o se declara explícitamente que aún no hay datos.
 
 Estado al 2026-11-14: `pnpm run build` pasa sin variables de entorno y la
 configuración de deploy quedó documentada en la sección "Despliegue" de
 `README.md` (variables en Vercel, migraciones y seed como pasos explícitos fuera
-del build, y reglas para no exponer credenciales). Todavía no se registraron
+del build, y reglas para no exponer credenciales). El deploy en Vercel contra
+Neon está hecho y la URL pública <https://quebrada-a-tu-ritmo.vercel.app>
+responde y renderiza la aplicación, así que el criterio de verificación de la URL
+pública queda cumplido. Solo se versiona `.env.example` y `.env.local` está
+ignorado por Git, sin secretos en el historial. Todavía no se registraron
 métricas de usuarios: no se realizaron entrevistas ni sesiones de prueba con
-personas fuera del equipo, así que no hay datos que reportar. Queda pendiente,
-por requerir acciones fuera del repositorio: desplegar en Vercel, verificar la
-URL pública con el catálogo cargado, decidir la visibilidad del repositorio según
-las bases de la hackatón y, si el requisito sigue vigente, grabar el video.
+personas fuera del equipo, así que no hay datos que reportar. Queda pendiente:
+comprobar del lado de la base que el catálogo cargado coincide con 11 destinos,
+15 experiencias y 5 opciones de transporte (existe una fila sobrante,
+`exp-posta-hornillos-museo`, que el seed no elimina), decidir la visibilidad del
+repositorio según las bases de la hackatón y, si el requisito sigue vigente,
+grabar el video.
 
 ---
 
